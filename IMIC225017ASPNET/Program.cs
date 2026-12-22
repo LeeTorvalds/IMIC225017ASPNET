@@ -11,7 +11,7 @@ namespace IMIC225017ASPNET
         static void Main(string[] args)
         {
             Console.WriteLine("Xin chào các bạn");
-            Console.WriteLine("Đến với khóa asspnet2!");
+            Console.WriteLine("Đến với khóa asspnet2! branch TriLhh");
         }
     }
 }
