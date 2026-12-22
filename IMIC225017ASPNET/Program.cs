@@ -10,7 +10,8 @@ namespace IMIC225017ASPNET
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.WriteLine("Xin chào các bạn");
+            Console.WriteLine("Đến với khóa asspnet2!");
         }
     }
 }
