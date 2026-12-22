@@ -10,6 +10,7 @@ namespace IMIC225017ASPNET
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello, World!");
         }
     }
 }
